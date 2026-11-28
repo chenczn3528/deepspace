@@ -1,6 +1,21 @@
 [
   {
     "character": "秦彻",
+    "name": "深渊回望",
+    "card_type_tag": "月晖",
+    "card_color_tag": "红漪",
+    "star": "5星",
+    "talent": "防御",
+    "get": "在[[「危域寻隙」]]活动中获取",
+    "permanent": "常驻",
+    "time": "2026/11/25",
+    "image_small": "https://patchwiki.biligame.com/images/lysk/thumb/0/0c/7nsy8f2wlrmuts0mug3ud8347azzkro.png/277px-%E6%80%9D%E5%BF%B5%E9%95%BF%E5%9B%BE-%E6%B7%B1%E6%B8%8A%E5%9B%9E%E6%9C%9B.png.jpeg",
+    "image": "https://patchwiki.biligame.com/images/lysk/thumb/0/0c/7nsy8f2wlrmuts0mug3ud8347azzkro.png/554px-%E6%80%9D%E5%BF%B5%E9%95%BF%E5%9B%BE-%E6%B7%B1%E6%B8%8A%E5%9B%9E%E6%9C%9B.png.jpeg",
+    "video_bvid": "",
+    "video_page": null
+  },
+  {
+    "character": "秦彻",
     "name": "悖序牵引",
     "card_type_tag": "月晖",
     "card_color_tag": "黄璃",

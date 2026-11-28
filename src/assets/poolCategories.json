@@ -422,6 +422,12 @@
     "icon": "🎁",
     "pools": [
       {
+        "name": "深渊回望",
+        "poolType": "single",
+        "roleCount": 1,
+        "isPermanent": false
+      },
+      {
         "name": "玄面无相",
         "poolType": "single",
         "roleCount": 1,
