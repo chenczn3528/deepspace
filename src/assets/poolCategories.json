@@ -422,6 +422,18 @@
     "icon": "🎁",
     "pools": [
       {
+        "name": "恒光凋华",
+        "poolType": "single",
+        "roleCount": 1,
+        "isPermanent": false
+      },
+      {
+        "name": "恒光初引",
+        "poolType": "single",
+        "roleCount": 1,
+        "isPermanent": false
+      },
+      {
         "name": "深渊回望",
         "poolType": "single",
         "roleCount": 1,
