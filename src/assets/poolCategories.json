@@ -7,6 +7,12 @@
         "name": "限时卡池",
         "pools": [
           {
+            "name": "白首共此约",
+            "poolType": "mixed",
+            "roleCount": 2,
+            "isPermanent": false
+          },
+          {
             "name": "待异梦重启",
             "poolType": "mixed",
             "roleCount": 5,
